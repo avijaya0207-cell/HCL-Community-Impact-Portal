@@ -162,3 +162,4 @@ document.getElementById("logoutBtn").addEventListener("click", () => {
 if (sessionStorage.getItem("impactAdminLogin") === "true") {
     showDashboard();
 }
+    });
