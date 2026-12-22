@@ -1,5 +1,4 @@
-const loginForm = document.getElementById("loginForm");
-
+document.addEventListener("DOMContentLoaded", function () {
 const loginSection = document.getElementById("loginSection");
 const dashboardSection = document.getElementById("dashboardSection");
 
